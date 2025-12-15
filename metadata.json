@@ -1,0 +1,5 @@
+{
+  "name": "GridAnim动画编辑 Studio",
+  "description": "A professional tool to slice 1:1 images into grids and play them back as frame-by-frame animations.",
+  "requestFramePermissions": []
+}
